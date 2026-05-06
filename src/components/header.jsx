@@ -36,6 +36,7 @@ const Header = () => {
 							Wallet
 						</NavLink>
 					</li>
+					
 				</ul>
 			</nav>
 		</header>
